@@ -1,0 +1,252 @@
+{
+  "receitas": [
+    {
+      "nome": "Strogonoff de frango",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 40,
+      "porcoes": 4,
+      "tags": ["prático"],
+      "ingredientes": [
+        {"item": "Peito de frango", "quantidade": 600, "unidade": "g", "secao": "Açougue"},
+        {"item": "Creme de leite", "quantidade": 400, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Extrato de tomate", "quantidade": 200, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Alho", "quantidade": 2, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Champignon", "quantidade": 200, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Corte o frango em cubos e tempere com sal e alho.",
+        "Refogue a cebola picada até dourar e junte o frango.",
+        "Quando o frango estiver cozido, acrescente o extrato de tomate e o champignon.",
+        "Desligue o fogo, misture o creme de leite e sirva com arroz e batata palha."
+      ]
+    },
+    {
+      "nome": "Macarrão ao alho e óleo",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 20,
+      "porcoes": 2,
+      "tags": ["vegetariano", "econômico", "prático"],
+      "ingredientes": [
+        {"item": "Macarrão espaguete", "quantidade": 250, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Alho", "quantidade": 4, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Azeite", "quantidade": 60, "unidade": "ml", "secao": "Mercearia"},
+        {"item": "Salsinha", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Cozinhe o macarrão em água com sal até ficar al dente.",
+        "Doure as fatias de alho no azeite em fogo baixo, sem queimar.",
+        "Misture o macarrão escorrido ao alho e finalize com salsinha picada."
+      ]
+    },
+    {
+      "nome": "Arroz, feijão e ovo frito",
+      "refeicoes": ["almoço"],
+      "tempo_minutos": 35,
+      "porcoes": 2,
+      "tags": ["econômico", "vegetariano"],
+      "ingredientes": [
+        {"item": "Arroz", "quantidade": 300, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Feijão carioca", "quantidade": 250, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Ovo", "quantidade": 2, "unidade": "un", "secao": "Laticínios"},
+        {"item": "Alho", "quantidade": 2, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Óleo", "quantidade": 40, "unidade": "ml", "secao": "Mercearia"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Refogue alho e cebola, junte o arroz e o dobro de água fervente.",
+        "Cozinhe o feijão já demolhado e tempere com alho refogado.",
+        "Frite os ovos e monte o prato."
+      ]
+    },
+    {
+      "nome": "Sopa de legumes",
+      "refeicoes": ["jantar"],
+      "tempo_minutos": 45,
+      "porcoes": 4,
+      "tags": ["vegetariano", "econômico"],
+      "ingredientes": [
+        {"item": "Batata", "quantidade": 500, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Cenoura", "quantidade": 300, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Abobrinha", "quantidade": 300, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Caldo de legumes", "quantidade": 1, "unidade": "un", "secao": "Mercearia"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Descasque e pique todos os legumes em cubos.",
+        "Refogue a cebola, junte os legumes e cubra com água.",
+        "Cozinhe por 30 minutos, acerte o sal e amasse parte dos legumes para engrossar."
+      ]
+    },
+    {
+      "nome": "Omelete de queijo e tomate",
+      "refeicoes": ["jantar", "lanche"],
+      "tempo_minutos": 15,
+      "porcoes": 1,
+      "tags": ["vegetariano", "prático", "econômico"],
+      "ingredientes": [
+        {"item": "Ovo", "quantidade": 3, "unidade": "un", "secao": "Laticínios"},
+        {"item": "Queijo mussarela", "quantidade": 80, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Tomate", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Orégano", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Bata os ovos com sal e despeje na frigideira antiaderente quente.",
+        "Quando começar a firmar, distribua o queijo e o tomate picado.",
+        "Dobre ao meio, finalize com orégano e sirva."
+      ]
+    },
+    {
+      "nome": "Panqueca de carne moída",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 50,
+      "porcoes": 4,
+      "tags": [],
+      "ingredientes": [
+        {"item": "Carne moída", "quantidade": 500, "unidade": "g", "secao": "Açougue"},
+        {"item": "Farinha de trigo", "quantidade": 200, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Leite", "quantidade": 500, "unidade": "ml", "secao": "Laticínios"},
+        {"item": "Ovo", "quantidade": 2, "unidade": "un", "secao": "Laticínios"},
+        {"item": "Molho de tomate", "quantidade": 500, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Bata no liquidificador o leite, os ovos, a farinha e uma pitada de sal.",
+        "Faça os discos em frigideira untada, um de cada vez.",
+        "Refogue a carne moída com cebola e recheie as panquecas.",
+        "Cubra com o molho de tomate e leve ao forno por 15 minutos."
+      ]
+    },
+    {
+      "nome": "Risoto de legumes",
+      "refeicoes": ["jantar"],
+      "tempo_minutos": 40,
+      "porcoes": 3,
+      "tags": ["vegetariano"],
+      "ingredientes": [
+        {"item": "Arroz", "quantidade": 300, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Abobrinha", "quantidade": 200, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Cenoura", "quantidade": 200, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Queijo parmesão", "quantidade": 100, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Caldo de legumes", "quantidade": 1, "unidade": "un", "secao": "Mercearia"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Azeite", "quantidade": 40, "unidade": "ml", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Refogue a cebola no azeite e junte o arroz por 2 minutos.",
+        "Adicione o caldo quente aos poucos, mexendo sempre.",
+        "Na metade do cozimento, junte os legumes em cubos pequenos.",
+        "Finalize com o parmesão ralado fora do fogo."
+      ]
+    },
+    {
+      "nome": "Frango grelhado com salada",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 30,
+      "porcoes": 2,
+      "tags": ["prático"],
+      "ingredientes": [
+        {"item": "Peito de frango", "quantidade": 400, "unidade": "g", "secao": "Açougue"},
+        {"item": "Alface", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Cenoura", "quantidade": 150, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Azeite", "quantidade": 30, "unidade": "ml", "secao": "Mercearia"},
+        {"item": "Limão", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Tempere o frango com sal, limão e alho por 20 minutos.",
+        "Grelhe em fogo médio até dourar dos dois lados.",
+        "Monte a salada e tempere com azeite e limão."
+      ]
+    },
+    {
+      "nome": "Escondidinho de carne",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 60,
+      "porcoes": 4,
+      "tags": [],
+      "ingredientes": [
+        {"item": "Carne moída", "quantidade": 500, "unidade": "g", "secao": "Açougue"},
+        {"item": "Mandioca", "quantidade": 1000, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Leite", "quantidade": 200, "unidade": "ml", "secao": "Laticínios"},
+        {"item": "Queijo mussarela", "quantidade": 150, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Cebola", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Manteiga", "quantidade": 50, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Cozinhe a mandioca até ficar bem macia e amasse com leite e manteiga.",
+        "Refogue a carne moída com cebola e tempere.",
+        "Monte em camadas: purê, carne, purê e queijo por cima.",
+        "Leve ao forno até gratinar."
+      ]
+    },
+    {
+      "nome": "Bife acebolado com purê",
+      "refeicoes": ["almoço", "jantar"],
+      "tempo_minutos": 40,
+      "porcoes": 2,
+      "tags": [],
+      "ingredientes": [
+        {"item": "Bife de alcatra", "quantidade": 400, "unidade": "g", "secao": "Açougue"},
+        {"item": "Batata", "quantidade": 600, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Cebola", "quantidade": 2, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Leite", "quantidade": 150, "unidade": "ml", "secao": "Laticínios"},
+        {"item": "Manteiga", "quantidade": 40, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Cozinhe as batatas, amasse e misture leite e manteiga até virar purê.",
+        "Tempere os bifes e sele em fogo alto.",
+        "Doure as cebolas em rodelas na mesma frigideira e cubra os bifes."
+      ]
+    },
+    {
+      "nome": "Salada de grão-de-bico",
+      "refeicoes": ["jantar", "lanche"],
+      "tempo_minutos": 20,
+      "porcoes": 2,
+      "tags": ["vegetariano", "prático"],
+      "ingredientes": [
+        {"item": "Grão-de-bico", "quantidade": 400, "unidade": "g", "secao": "Mercearia"},
+        {"item": "Tomate", "quantidade": 2, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Cebola roxa", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Azeite", "quantidade": 40, "unidade": "ml", "secao": "Mercearia"},
+        {"item": "Limão", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Salsinha", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"}
+      ],
+      "modo_preparo": [
+        "Escorra e lave bem o grão-de-bico cozido.",
+        "Pique o tomate e a cebola roxa em cubinhos.",
+        "Misture tudo com azeite, limão, sal e salsinha."
+      ]
+    },
+    {
+      "nome": "Sanduíche natural de frango",
+      "refeicoes": ["lanche"],
+      "tempo_minutos": 25,
+      "porcoes": 2,
+      "tags": ["prático"],
+      "ingredientes": [
+        {"item": "Pão de forma", "quantidade": 4, "unidade": "un", "secao": "Padaria"},
+        {"item": "Peito de frango", "quantidade": 200, "unidade": "g", "secao": "Açougue"},
+        {"item": "Requeijão", "quantidade": 100, "unidade": "g", "secao": "Laticínios"},
+        {"item": "Cenoura", "quantidade": 100, "unidade": "g", "secao": "Hortifruti"},
+        {"item": "Alface", "quantidade": 1, "unidade": "un", "secao": "Hortifruti"},
+        {"item": "Sal", "quantidade": 0, "unidade": "a gosto", "secao": "Mercearia"}
+      ],
+      "modo_preparo": [
+        "Cozinhe e desfie o peito de frango.",
+        "Misture o frango com requeijão e cenoura ralada.",
+        "Monte o sanduíche com folhas de alface."
+      ]
+    }
+  ]
+}
